@@ -1,0 +1,15 @@
+   563 ouvert net
+  4625 ticket 1 en 0 ms
+  8656 ticket 2 en 0 ms
+ 12672 ticket 3 en 0 ms
+ 16688 ticket 4 en 0 ms
+ 20703 ticket 5 en 0 ms
+ 24719 ticket 6 en 0 ms
+ 28734 ticket 7 en 0 ms
+ 32750 ticket 8 en 0 ms
+ 36766 ticket 9 en 0 ms
+ 40781 ticket 10 en 0 ms
+ 44797 ticket 11 en 0 ms
+ 48813 ticket 12 en 0 ms
+ 52828 ticket 13 en 0 ms
+ 56844 ticket 14 en 0 ms

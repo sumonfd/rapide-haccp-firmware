@@ -1,0 +1,111 @@
+﻿
+Windows : Microsoft Windows Server 2022 Datacenter 10.0.20348   PowerShell 5.1.20348.6016   utilisateur runneradmin   session 2
+port serie : COM2
+antivirus : temps reel True, scripts True, signatures 1.467.136.0 du 12/23/2026 05:30:23
+  -- reseau au depart
+  carte Ethernet 3 : DHCP Enabled, adresses 10.1.0.14(Dhcp)
+  carte vEthernet (nat) : DHCP Disabled, adresses 172.23.224.1(Manual)
+  Internet : 200
+
+=== vraie fenetre et vrai clavier
+  avertissement de Windows : True
+  fenetre du programme : False
+  -- etat vraie fenetre
+  passerelle : {"shared":"","version":"3.7","ok":true,"configured":true,"kind":"serie","app":"rapide-passerelle","printer":"port COM2 a 19200 bauds","pc":"runnervm4wwbs"}
+  tache : Running, dernier lancement 12/23/2026 15:08:08, resultat 267009, groupe Users, niveau Highest
+  programme : 5940 session 2 powershell  -NoProfile -ExecutionPolicy Bypass -File "C:\Users\runneradmin\Downloads\RAPIDE-Imprimante\RAPIDE-Imprimante.ps1" 
+  programme : 3888 session 2 "powershell.exe" -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\ProgramData\RapideHACCP\passerelle\RAPIDE-Imprimante.ps1" -Auto -ConfigDir "C:\ProgramData\RapideHACCP\reglages"
+  etiquette : HTTP 200 {"ok":true,"printer":"port COM2 a 19200 bauds"} en 1.2 s
+  fenetre fermee : True
+
+=== desinstaller (vraie fenetre)
+  duree 3 s, code 0
+  |   =====================================================
+  |    RAPIDE HACCP - Passerelle d'impression  v3.7
+  |   =====================================================
+  | o
+  |   C'est fait. La caisse et son imprimante n'ont pas ete touchees.
+  | Press any key to continue . . . 
+
+=== kit PC de la caisse, installation
+  duree 69 s
+  |   ==============================================
+  |    RAPIDE HACCP  -  installation sur la caisse
+  |   ==============================================
+  |   [1/4] Fichiers copies dans C:\Users\runneradmin\AppData\Local\RAPIDE HACCP
+  |   [2/4] Icone RAPIDE HACCP creee (bureau + menu Demarrer)
+  | [reponse : n]
+  | n
+  |   Astuce : une vieille television ou un moniteur branche en HDMI sur ce PC
+  |   peut afficher les temperatures en grand, comme un ecran mural.
+  | [reponse : n]
+  | n
+  |   [3/4] Ecran mural : non
+  |   Etiquettes DLC : l'imprimante a tickets de la caisse peut imprimer les
+  |   etiquettes pour tous vos appareils. Le logiciel de caisse n'est pas touche.
+  | [reponse : o]
+  | o
+  |   =====================================================
+  |    RAPIDE HACCP - Passerelle d'impression  v3.7
+  |   =====================================================
+  |   Pare-feu : regle 'RAPIDE HACCP - imprimante' (TCP 9100, reseau local) creee.
+  |   Recherche de l'imprimante...
+  |     - files d'impression Windows : 2 (dont 0 utilisable(s))
+  |     - Communications Port (COM2) : garde par caisse32 ; impression possible par sa connexion
+  |     - recherche d'imprimantes reseau (port 9100)...
+  |       aucune
+  |   Reglage automatique : recherche de l'imprimante a tickets...
+  |   COM2 est garde par le logiciel de caisse (caisse32).
+  |   On imprime par sa connexion : la caisse n'est ni arretee, ni modifiee.
+  | [reponse : o]
+  | o
+  |   Imprimante trouvee : port COM2 a 19200 bauds
+  |   Derniere etape : la passerelle va tourner toute seule, sans fenetre...
+  |   =====================================================
+  |    C'EST PRET
+  |   =====================================================
+  |   Sur ce PC      : app.rapidehaccp.fr > Etiquettes > Imprimer
+  |                    (rechargez la page si elle etait deja ouverte)
+  |   iPhone / iPad  : Reglages > Imprimante thermique >
+  |                    Trouver et regler automatiquement
+  |                    (adresse de ce PC : 10.1.0.14, port 9100)
+  |   La passerelle tourne maintenant toute seule et demarre avec Windows.
+  |   Vous pouvez fermer cette fenetre.
+  |   Pour tout enlever un jour : Desinstaller-Imprimante.bat
+  |   [4/4] Passerelle d'impression active (tourne toute seule, demarre avec Windows)
+  |   ============================================================
+  |    Termine !  RAPIDE HACCP va s'ouvrir.
+  |    1. Connectez-vous (memes identifiants que sur l'iPhone).
+  |    2. Page 'Aujourd'hui' > Point de controle > Activer les notifications.
+  |    3. Laissez la fenetre ouverte (reduite si vous voulez) :
+  |       toutes les 30 min, l'app verifie les risques et vous previent.
+  |   ============================================================
+  | [reponse : ]
+  -- etat apres le kit
+  passerelle : {"shared":"","version":"3.7","ok":true,"configured":true,"kind":"serie","app":"rapide-passerelle","printer":"port COM2 a 19200 bauds","pc":"runnervm4wwbs"}
+  tache : Running, dernier lancement 12/23/2026 15:10:10, resultat 267009, groupe Users, niveau Highest
+  programme : 644 session 2 "powershell.exe" -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\ProgramData\RapideHACCP\passerelle\RAPIDE-Imprimante.ps1" -Auto -ConfigDir "C:\ProgramData\RapideHACCP\reglages"
+  raccourcis Desktop : RAPIDE HACCP.lnk
+  raccourcis Startup : 
+  etiquette : HTTP 200 {"ok":true,"printer":"port COM2 a 19200 bauds"} en 1.3 s
+
+=== kit PC de la caisse, desinstallation
+  duree 21 s
+  |   RAPIDE HACCP - desinstallation
+  | [reponse : o]
+  | o
+  |   Passerelle d'impression : repondez Oui a Windows...
+  |   =====================================================
+  |    RAPIDE HACCP - Passerelle d'impression  v3.7
+  |   =====================================================
+  |   C'est fait. La caisse et son imprimante n'ont pas ete touchees.
+  |   RAPIDE HACCP a ete retire de ce PC.
+  | [reponse : ]
+  | The system cannot find the path specified.
+  -- etat apres la desinstallation du kit
+  passerelle : ne repond pas (Unable to connect to the remote server)
+  tache : absente
+  reste le dossier : False, la tache : False
+  -- imprimantes a la fin : Microsoft XPS Document Writer [Microsoft XPS Document Writer v4 / PORTPROMPT:], Microsoft Print to PDF [Microsoft Print To PDF / PORTPROMPT:] PAR DEFAUT
+
+FIN phase 3
