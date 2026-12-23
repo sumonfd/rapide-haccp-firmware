@@ -1,0 +1,4 @@
+       CNCA0 PortName=COM31,EmuBR=yes
+       CNCB0 PortName=COM32,EmuBR=yes
+ComDB: COM31 - logged as "in use"
+ComDB: COM32 - logged as "in use"
