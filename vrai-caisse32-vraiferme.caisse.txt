@@ -1,0 +1,6 @@
+   969 ouvert, ticket 1 parti (543 octets), compteur 543, envoi suspendu
+  1937 notre etiquette est en file : 24192 octets, partis 0
+ 26953 apres 25000 ms : 24192 octets en file, partis 0
+ 27359 ferme en 406 ms
+ 27359 rouvert apres 0 ms
+ 60031 fin : partis depuis la reouverture 24192

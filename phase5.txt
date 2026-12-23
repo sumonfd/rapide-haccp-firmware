@@ -1,0 +1,45 @@
+﻿
+Windows : Microsoft Windows Server 2022 Datacenter 10.0.20348   PowerShell 5.1.20348.6016   .NET 4.0.30319.42000
+Ports avant : COM2
+port : COM2 \Device\Serial0, pilote C:\Windows\system32\drivers\serial.sys
+taille de l'etiquette envoyee : 24192 octets
+
+=== COM2 caisse64 vraiferme
+  etiquette : attente l'imprimante demande d'attendre 1/1, promise True, 0 octets, 9072 ms
+  apres l'attente : COM2 bloque 0 octets sur 24192 (code Windows 258) 0/1, reste 24192
+  suite : ok code Windows 5, 24192/24192 octets par la caisse, essai 1
+  caisse :    329 ouvert, ticket 1 parti (543 octets), compteur 543, envoi suspendu
+  caisse :   1391 notre etiquette est en file : 24192 octets, partis 0
+  caisse :  26407 apres 25000 ms : 24192 octets en file, partis 0
+  caisse :  26813 ferme en 406 ms
+  caisse :  26922 rouvert apres 109 ms
+  caisse :  60047 fin : partis depuis la reouverture 24192
+
+=== COM2 caisse32 vraiferme
+  etiquette : attente l'imprimante demande d'attendre 1/1, promise True, 0 octets, 9094 ms
+  apres l'attente : COM2 bloque 0 octets sur 24192 (code Windows 258) 0/1, reste 24192
+  suite : ok code Windows 5, 24192/24192 octets par la caisse, essai 1
+  caisse :    969 ouvert, ticket 1 parti (543 octets), compteur 543, envoi suspendu
+  caisse :   1937 notre etiquette est en file : 24192 octets, partis 0
+  caisse :  26953 apres 25000 ms : 24192 octets en file, partis 0
+  caisse :  27359 ferme en 406 ms
+  caisse :  27359 rouvert apres 0 ms
+  caisse :  60031 fin : partis depuis la reouverture 24192
+
+=== COM2 caisse64 vraireprend
+  etiquette : attente l'imprimante demande d'attendre 1/1, promise True, 0 octets, 8847 ms
+  apres l'attente : COM2 ok  1/1, reste 0
+  caisse :    328 ouvert, ticket 1 parti (543 octets), compteur 543, envoi suspendu
+  caisse :   1313 notre etiquette est en file : 24192 octets, partis 0
+  caisse :  26313 apres 25000 ms : 24192 octets en file, partis 0
+  caisse :  60000 fin : 0 octets en file, partis 24192
+
+=== COM2 caisse32 vraireprend
+  etiquette : attente l'imprimante demande d'attendre 1/1, promise True, 0 octets, 8884 ms
+  apres l'attente : COM2 ok  1/1, reste 0
+  caisse :    328 ouvert, ticket 1 parti (543 octets), compteur 543, envoi suspendu
+  caisse :   1328 notre etiquette est en file : 24192 octets, partis 0
+  caisse :  26344 apres 25000 ms : 24192 octets en file, partis 0
+  caisse :  60031 fin : 0 octets en file, partis 24192
+
+FIN phase 5
