@@ -1,0 +1,22 @@
+    15 ouvert net
+  3015 ticket 1 en 0 ms
+  6031 ticket 2 en 0 ms
+  9046 ticket 3 en 0 ms
+ 12046 ticket 4 en 0 ms
+ 15062 ticket 5 en 0 ms
+ 18062 ticket 6 en 0 ms
+ 21078 ticket 7 en 0 ms
+ 24093 ticket 8 en 0 ms
+ 27093 ticket 9 en 0 ms
+ 30109 ticket 10 en 0 ms
+ 33125 ticket 11 en 0 ms
+ 36125 ticket 12 en 0 ms
+ 39125 ticket 13 en 0 ms
+ 42140 ticket 14 en 0 ms
+ 45156 ticket 15 en 0 ms
+ 48156 ticket 16 en 0 ms
+ 51171 ticket 17 en 0 ms
+ 54171 ticket 18 en 0 ms
+ 57187 ticket 19 en 0 ms
+ 60187 ticket 20 en 0 ms
+ 60203 caisse fermee normalement apres 20 tickets, attente la plus longue 0 ms
