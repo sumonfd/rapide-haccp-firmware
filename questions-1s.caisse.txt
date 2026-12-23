@@ -1,0 +1,5 @@
+   500 ouvert questions
+ 26328 ticket 1 en 375 ms
+ 51110 ticket 2 en 422 ms
+ 75110 questions 43, sans reponse 0, la plus longue 1844 ms
+ 75110 caisse fermee normalement apres 2 tickets, attente la plus longue 422 ms
