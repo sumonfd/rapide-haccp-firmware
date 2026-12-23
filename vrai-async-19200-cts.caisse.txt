@@ -1,0 +1,2 @@
+    15 ouvert async
+ 40000 caisse fermee normalement apres 0 tickets, attente la plus longue 0 ms

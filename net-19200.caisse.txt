@@ -1,0 +1,8 @@
+     0 ouvert net
+  5579 ticket 1 en 563 ms
+ 12219 ticket 2 en 1625 ms
+ 19391 ticket 3 en 2172 ms
+ 24688 ticket 4 en 281 ms
+ 40954 ticket 5 en 11266 ms
+ 46235 ticket 6 en 281 ms
+ 46235 caisse fermee normalement apres 6 tickets, attente la plus longue 11266 ms

@@ -1,0 +1,213 @@
+﻿
+Windows : Microsoft Windows Server 2022 Datacenter 10.0.20348   PowerShell 5.1.20348.6016   .NET 4.0.30319.42000
+Ports avant : COM2
+  port : OK Communications Port (COM2) ACPI\PNP0501\2
+nom Windows de COM2 : \Device\Serial0
+
+=== VRAI PORT COM2 caisse32 net 19200 bauds, delai 0
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse32 (7072 attendu 7072) 19200 bauds 8 bits, delai 0 ms, trouve en 28 ms, total 31 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 1041 ms (cable a 19200 bauds : 12.6 s), compteur True
+  etiquette 2 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 968 ms (cable a 19200 bauds : 12.6 s), compteur True
+  caisse : code de sortie 
+  port rendu apres la fermeture de la caisse : True en 16 ms
+  caisse :  20610 caisse fermee normalement apres 4 tickets, attente la plus longue 0 ms
+  caisse, erreurs : 0 
+
+=== VRAI PORT COM2 caisse64 async 19200 bauds, delai 0
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (7136 attendu 7136) 19200 bauds 8 bits, delai 0 ms, trouve en 17 ms, total 19 ms, refuses : 
+  etiquette 1 : attente l'imprimante n'est pas prete | 0/1 faites, 0 octets, recherche 0 ms, total 5844 ms (cable a 19200 bauds : 0.0 s), compteur True
+  etiquette 2 : attente l'imprimante n'est pas prete | 0/1 faites, 0 octets, recherche 0 ms, total 5866 ms (cable a 19200 bauds : 0.0 s), compteur True
+  caisse : code de sortie 
+  port rendu apres la fermeture de la caisse : True en 16 ms
+  caisse :  40000 caisse fermee normalement apres 0 tickets, attente la plus longue 0 ms
+  caisse, erreurs : 0 
+
+=== VRAI PORT COM2 caisse32 sync 19200 bauds, delai 0
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse32 (4920 attendu 4920) 19200 bauds 8 bits, delai 0 ms, trouve en 44 ms, total 482 ms, refuses : 
+  etiquette 1 : attente l'imprimante n'est pas prete | 0/1 faites, 0 octets, recherche 107 ms, total 7113 ms (cable a 19200 bauds : 0.0 s), compteur True
+  caisse : code de sortie 
+  port rendu apres la fermeture de la caisse : True en 16 ms
+  caisse :  50047 caisse fermee normalement apres 0 tickets, attente la plus longue 0 ms
+  caisse, erreurs : 0 
+com0com : com0com-2.2.2.0-x64-fre-signed.zip : \com0com.cat | \com0com.inf | \com0com.sys | \ReadMe.txt | \setup.dll | \setupc.exe | \setupg.exe | \uninstall.exe | \$PLUGINSDIR\modern-wizard.bmp | \$PLUGINSDIR\nsDialogs.dll | \$PLUGINSDIR\System.dll
+  com0com.cat : Valid / CN=Steven William Hatchett, O=Steven William Hatchett, L=Middleton, S=ID, C=US / valable jusqu'au 09/23/2011 03:11:27
+  com0com.sys : NotSigned /  / valable jusqu'au 
+    setupc : code 
+           CNCA0 PortName=COM31,EmuBR=yes
+           CNCB0 PortName=COM32,EmuBR=yes
+    ComDB: COM31 - logged as "in use"
+    ComDB: COM32 - logged as "in use"
+  ports : COM2, COM31, COM32
+  OK CNCPorts com0com - serial port emulator COM0COM\PORT\CNCA0 probleme CM_PROB_NONE
+  OK CNCPorts com0com - serial port emulator COM0COM\PORT\CNCB0 probleme CM_PROB_NONE
+  OK CNCPorts com0com - bus for serial port pair emulator ROOT\CNCPORTS\0000 probleme CM_PROB_NONE
+nom Windows de COM31 : \Device\com0com10
+
+=== papier-19200
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (7700 attendu 7700) 19200 bauds 8 bits, delai 0 ms, trouve en 18 ms, refuses : 
+  etiquette 1 : attente l'imprimante demande d'attendre | 1/1 faites, 0 octets, recherche 0 ms, total 14706 ms, reste a finir 0, compteur False, PROMISE (sortira toute seule)
+  etiquette 2 : attente une etiquette attend deja l'imprimante | 0/0 faites, 0 octets, recherche 0 ms, total 20006 ms, reste a finir 0, compteur False
+  etiquette 3 : ok  | 1/1 faites, 24192 octets, recherche 8601 ms, total 22292 ms, reste a finir 0, compteur True
+  apres l'attente : COM31 ok  1/1, reste 0
+  caisse : code de sortie 
+  caisse :  76532 caisse fermee normalement apres 2 tickets, attente la plus longue 16219 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 49470 octets, etiquettes intactes 2, tickets de caisse entiers 2, debuts de ticket 2
+
+=== papier-rouvre
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (4776 attendu 4776) 19200 bauds 8 bits, delai 0 ms, trouve en 16 ms, refuses : 
+  etiquette 1 : attente l'imprimante demande d'attendre | 1/1 faites, 0 octets, recherche 0 ms, total 14743 ms, reste a finir 0, compteur False, PROMISE (sortira toute seule)
+  apres l'attente : COM31 bloque 9028 octets sur 24192 (code Windows 258) 0/1, reste 15164
+  caisse : code de sortie 
+  suite envoyee : 15164 octets par le port libre en 8208 ms, essai 17, 58 s apres l'arret
+  caisse :  20421 ferme en 406 ms
+  caisse :  20531 rouvert apres 110 ms
+  caisse :  50093 caisse fermee normalement apres 0 tickets, attente la plus longue 406 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 24192 octets, etiquettes intactes 1, tickets de caisse entiers 0, debuts de ticket 0
+
+=== papier-usb
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse32 (4896 attendu 4896) 19200 bauds 8 bits, delai 0 ms, trouve en 16 ms, refuses : 
+  etiquette 1 : attente l'imprimante demande d'attendre | 1/1 faites, 0 octets, recherche 0 ms, total 16945 ms, reste a finir 0, compteur False, PROMISE (sortira toute seule)
+  etiquette 2 : attente une etiquette attend deja l'imprimante | 0/0 faites, 0 octets, recherche 0 ms, total 20003 ms, reste a finir 0, compteur False
+  etiquette 3 : ok  | 1/1 faites, 24192 octets, recherche 4316 ms, total 18009 ms, reste a finir 0, compteur True
+  apres l'attente : COM31 ok  1/1, reste 0
+  caisse : code de sortie 
+  caisse :  75015 caisse fermee normalement apres 2 tickets, attente la plus longue 14062 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 49470 octets, etiquettes intactes 2, tickets de caisse entiers 2, debuts de ticket 2
+
+=== papier-delai
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (5176 attendu 5176) 19200 bauds 8 bits, delai 1500 ms, trouve en 16 ms, refuses : 
+  etiquette 1 : attente l'imprimante demande d'attendre | 1/1 faites, 9018 octets, recherche 0 ms, total 13628 ms, reste a finir 0, compteur False, PROMISE (sortira toute seule)
+  etiquette 2 : attente une etiquette attend deja l'imprimante | 0/0 faites, 0 octets, recherche 0 ms, total 20009 ms, reste a finir 0, compteur False
+  etiquette 3 : ok  | 1/1 faites, 24232 octets, recherche 9771 ms, total 23212 ms, reste a finir 0, compteur True
+  apres l'attente : COM31 ok  1/1, reste 0
+  caisse : code de sortie 
+  caisse :  92656 caisse fermee normalement apres 3 tickets, attente la plus longue 2046 ms
+  caisse, lignes a regarder : 1  32062 ticket 1 en 2046 ms ERREUR TimeoutException
+  imprimante : recu 49550 octets, etiquettes intactes 0, tickets de caisse entiers 2, debuts de ticket 2
+
+=== papier-sync
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse32 (4252 attendu 4252) 19200 bauds 8 bits, delai 0 ms, trouve en 29 ms, refuses : 
+  etiquette 1 : attente l'imprimante demande d'attendre | 1/1 faites, 6602 octets, recherche 0 ms, total 18773 ms, reste a finir 0, compteur False, PROMISE (sortira toute seule)
+  etiquette 2 : attente une etiquette attend deja l'imprimante | 0/0 faites, 0 octets, recherche 0 ms, total 20000 ms, reste a finir 0, compteur False
+  etiquette 3 : attente une etiquette attend deja l'imprimante | 0/0 faites, 0 octets, recherche 0 ms, total 20008 ms, reste a finir 0, compteur False
+  apres l'attente : COM31 ok  1/1, reste 0
+  caisse : code de sortie 
+  caisse :   7593 question bloquee 2093 ms
+  caisse :   9140 question bloquee 1547 ms
+  caisse :  56125 question bloquee 46985 ms
+  caisse :  62312 question bloquee 2094 ms
+  caisse :  63859 question bloquee 1547 ms
+  caisse :  65828 question bloquee 1969 ms
+  caisse :  95000 caisse fermee normalement apres 2 tickets, attente la plus longue 2000 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 38751 octets, etiquettes intactes 1, tickets de caisse entiers 2, debuts de ticket 2
+
+=== papier-fermee
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (8044 attendu 8044) 19200 bauds 8 bits, delai 0 ms, trouve en 17 ms, refuses : 
+  etiquette 1 : attente l'imprimante demande d'attendre | 1/1 faites, 6602 octets, recherche 0 ms, total 14799 ms, reste a finir 0, compteur False, PROMISE (sortira toute seule)
+  caisse : code de sortie 
+  apres l'attente : COM31 bloque 2423 octets sur 3583 (code Windows 258) 0/1, reste 15167
+  !!! suite jamais partie : 15167 octets
+  caisse :  20016 caisse fermee normalement apres 0 tickets, attente la plus longue 0 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 9011 octets, etiquettes intactes 0, tickets de caisse entiers 0, debuts de ticket 0
+
+=== net-19200
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (536 attendu 536) 19200 bauds 8 bits, delai 0 ms, trouve en 16 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 32992 octets, recherche 0 ms, total 21288 ms, reste a finir 0, compteur True
+  etiquette 2 : ok  | 1/1 faites, 29141 octets, recherche 0 ms, total 16874 ms, reste a finir 0, compteur True
+  caisse : code de sortie 
+  caisse :  46235 caisse fermee normalement apres 6 tickets, attente la plus longue 11266 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 65391 octets, etiquettes intactes 1, tickets de caisse entiers 6, debuts de ticket 6
+
+=== delai-19200
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (7556 attendu 7556) 19200 bauds 8 bits, delai 1500 ms, trouve en 15 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 28103 octets, recherche 0 ms, total 18737 ms, reste a finir 0, compteur True
+  caisse : code de sortie 
+  caisse :  38391 caisse fermee normalement apres 7 tickets, attente la plus longue 828 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 31904 octets, etiquettes intactes 0, tickets de caisse entiers 7, debuts de ticket 7
+
+=== compacte-9600
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse32 (892 attendu 892) 9600 bauds 8 bits, delai 0 ms, trouve en 16 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 15778 octets, recherche 0 ms, total 17243 ms, reste a finir 0, compteur True
+  caisse : code de sortie 
+  caisse :  40031 caisse fermee normalement apres 4 tickets, attente la plus longue 14297 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 17950 octets, etiquettes intactes 1, tickets de caisse entiers 4, debuts de ticket 4
+
+=== neuve-9600
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse32 (7016 attendu 7016) 9600 bauds 8 bits, delai 0 ms, trouve en 15 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 41736 octets, recherche 0 ms, total 47001 ms, reste a finir 0, compteur True
+  caisse : code de sortie 
+  caisse :  63219 caisse fermee normalement apres 5 tickets, attente la plus longue 12578 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 44451 octets, etiquettes intactes 0, tickets de caisse entiers 5, debuts de ticket 5
+
+=== delai-9600
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse32 (5408 attendu 5408) 9600 bauds 8 bits, delai 700 ms, trouve en 17 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 19545 octets, recherche 0 ms, total 25274 ms, reste a finir 0, compteur True
+  caisse : code de sortie 
+  caisse :  76843 caisse fermee normalement apres 10 tickets, attente la plus longue 1156 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 24989 octets, etiquettes intactes 0, tickets de caisse entiers 10, debuts de ticket 10
+
+=== net32-115200
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse32 (7216 attendu 7216) 115200 bauds 8 bits, delai 0 ms, trouve en 16 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 2996 ms, reste a finir 0, compteur True
+  etiquette 2 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 2970 ms, reste a finir 0, compteur True
+  etiquette 3 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 2971 ms, reste a finir 0, compteur True
+  etiquette 4 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 2985 ms, reste a finir 0, compteur True
+  etiquette 5 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 2970 ms, reste a finir 0, compteur True
+  caisse : code de sortie 
+  caisse :  30250 caisse fermee normalement apres 11 tickets, attente la plus longue 485 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 126961 octets, etiquettes intactes 5, tickets de caisse entiers 11, debuts de ticket 11
+
+=== sync-19200
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (6136 attendu 6136) 19200 bauds 8 bits, delai 0 ms, trouve en 28 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 39782 octets, recherche 107 ms, total 28453 ms, reste a finir 0, compteur True
+  etiquette 2 : erreur la caisse vient de fermer le port | 0/1 faites, 29095 octets, recherche 107 ms, total 21462 ms, reste a finir 0, compteur True
+  caisse : code de sortie 
+  caisse :   8532 question bloquee 3719 ms
+  caisse :  14172 question bloquee 2109 ms
+  caisse :  15875 question bloquee 1703 ms
+  caisse :  20547 question bloquee 1156 ms
+  caisse :  22625 question bloquee 2078 ms
+  caisse :  23813 question bloquee 1188 ms
+  caisse :  51469 caisse fermee normalement apres 6 tickets, attente la plus longue 2265 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 72135 octets, etiquettes intactes 0, tickets de caisse entiers 6, debuts de ticket 6
+
+=== plusieurs etiquettes dans un seul envoi (ancienne application web)
+  ok  3/3 en 20975 ms
+  recu 145246 octets, etiquettes intactes 0, tickets de caisse entiers 11, debuts de ticket 11
+  caisse :  25094 caisse fermee normalement apres 11 tickets, attente la plus longue 1735 ms
+
+=== port libre (caisse fermee)
+  qui garde : libre 
+  direct 1 : ok  1/1 en 2934 ms
+  direct 2 : ok  1/1 en 2938 ms
+  recu 48388 octets, etiquettes intactes 2, tickets de caisse entiers 0, debuts de ticket 0
+
+FIN phase 1

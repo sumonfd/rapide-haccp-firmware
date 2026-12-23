@@ -1,0 +1,22 @@
+     0 ouvert sync
+  8532 question bloquee 3719 ms
+ 10750 ticket 1 en 2218 ms
+ 14172 question bloquee 2109 ms
+ 15875 question bloquee 1703 ms
+ 18094 ticket 2 en 2219 ms
+ 20547 question bloquee 1156 ms
+ 22625 question bloquee 2078 ms
+ 23813 question bloquee 1188 ms
+ 26078 ticket 3 en 2265 ms
+ 29469 question bloquee 2078 ms
+ 31188 question bloquee 1719 ms
+ 31469 ticket 4 en 281 ms
+ 35219 question bloquee 2109 ms
+ 36922 question bloquee 1703 ms
+ 39141 ticket 5 en 2219 ms
+ 42782 question bloquee 2110 ms
+ 44485 question bloquee 1703 ms
+ 46703 ticket 6 en 2218 ms
+ 49391 question bloquee 1156 ms
+ 51469 question bloquee 2078 ms
+ 51469 caisse fermee normalement apres 6 tickets, attente la plus longue 2265 ms
