@@ -1,0 +1,4 @@
+   313 ouvert, ticket 1 parti (543 octets), compteur 543, envoi suspendu
+  1328 notre etiquette est en file : 24192 octets, partis 0
+ 26328 apres 25000 ms : 24192 octets en file, partis 0
+ 60000 fin : 0 octets en file, partis 24192
