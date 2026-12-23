@@ -1,0 +1,3 @@
+   594 ouvert
+ 20985 ferme en 375 ms
+ 80047 caisse fermee normalement apres 0 tickets, attente la plus longue 375 ms

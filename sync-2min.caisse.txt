@@ -1,0 +1,6 @@
+    31 ouvert sync
+  8297 question bloquee 2109 ms
+  9844 question bloquee 1547 ms
+112422 question bloquee 102578 ms
+222625 question bloquee 8000 ms
+240047 caisse fermee normalement apres 0 tickets, attente la plus longue 0 ms

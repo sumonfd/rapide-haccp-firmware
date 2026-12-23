@@ -1,0 +1,9 @@
+Select-String : Cannot find path 'D:\a\rapide-haccp-firmware\rapide-haccp-firmware\sortie\lot.caisse.txt' because it 
+does not exist.
+At D:\a\rapide-haccp-firmware\rapide-haccp-firmware\src\essai\phase4.ps1:134 char:35
++ ...  -and -not (Select-String -Path "$Sortie\lot.caisse.txt" -Pattern 'ou ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (D:\a\rapide-hac...\lot.caisse.txt:String) [Select-String], ItemNotFound 
+   Exception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SelectStringCommand
+ 
