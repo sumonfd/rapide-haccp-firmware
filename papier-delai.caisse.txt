@@ -1,0 +1,5 @@
+    15 ouvert net
+ 32125 ticket 1 en 2110 ms ERREUR TimeoutException
+ 62422 ticket 2 en 282 ms
+ 92703 ticket 3 en 281 ms
+ 92703 caisse fermee normalement apres 3 tickets, attente la plus longue 2110 ms
