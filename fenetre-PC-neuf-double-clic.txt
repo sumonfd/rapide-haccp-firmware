@@ -1,0 +1,39 @@
+
+  =====================================================
+   RAPIDE HACCP - Passerelle d'impression  v3.7
+  =====================================================
+
+  Pare-feu : regle 'RAPIDE HACCP - imprimante' (TCP 9100, reseau local) creee.
+
+  Recherche de l'imprimante...
+    - files d'impression Windows : 1 (dont 0 utilisable(s))
+    - Communications Port (COM2) : garde par caisse32 ; impression possible par sa connexion
+    - recherche d'imprimantes reseau (port 9100)...
+      aucune
+
+
+  Reglage automatique : recherche de l'imprimante a tickets...
+
+  COM2 est garde par le logiciel de caisse (caisse32).
+  On imprime par sa connexion : la caisse n'est ni arretee, ni modifiee.
+o
+
+  Imprimante trouvee : port COM2 a 19200 bauds
+
+  Derniere etape : la passerelle va tourner toute seule, sans fenetre...
+
+  =====================================================
+   C'EST PRET
+  =====================================================
+  Sur ce PC      : app.rapidehaccp.fr > Etiquettes > Imprimer
+                   (rechargez la page si elle etait deja ouverte)
+  iPhone / iPad  : Reglages > Imprimante thermique >
+                   Trouver et regler automatiquement
+                   (adresse de ce PC : 10.1.0.7, port 9100)
+
+  La passerelle tourne maintenant toute seule et demarre avec Windows.
+  Vous pouvez fermer cette fenetre.
+  Pour tout enlever un jour : Desinstaller-Imprimante.bat
+
+
+Press any key to continue . . . 

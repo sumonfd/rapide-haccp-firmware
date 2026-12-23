@@ -1,0 +1,26 @@
+    16 ouvert net
+  4016 ticket 1 en 0 ms
+  8032 ticket 2 en 0 ms
+ 12032 ticket 3 en 0 ms
+ 16032 ticket 4 en 0 ms
+ 20047 ticket 5 en 0 ms
+ 24047 ticket 6 en 0 ms
+ 28063 ticket 7 en 16 ms
+ 32063 ticket 8 en 0 ms
+ 36078 ticket 9 en 0 ms
+ 40094 ticket 10 en 0 ms
+ 44110 ticket 11 en 0 ms
+ 48110 ticket 12 en 0 ms
+ 52125 ticket 13 en 0 ms
+ 56125 ticket 14 en 0 ms
+ 60125 ticket 15 en 0 ms
+ 64141 ticket 16 en 16 ms
+ 68141 ticket 17 en 0 ms
+ 72141 ticket 18 en 0 ms
+ 76157 ticket 19 en 16 ms
+ 80157 ticket 20 en 0 ms
+ 84157 ticket 21 en 0 ms
+ 88157 ticket 22 en 0 ms
+ 92157 ticket 23 en 0 ms
+ 96172 ticket 24 en 15 ms
+100172 ticket 25 en 0 ms
