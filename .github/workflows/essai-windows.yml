@@ -1,0 +1,27 @@
+name: Essai Windows
+on:
+  push:
+    branches: [essai-windows]
+permissions:
+  contents: write
+concurrency:
+  group: essai-windows-vrai
+  cancel-in-progress: true
+jobs:
+  essai:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2022, windows-2025]
+        phase: [phase2, phase6]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: src }
+      - name: Essai
+        shell: powershell
+        env:
+          JETON: ${{ github.token }}
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File src\essai\lancer.ps1 -Script ${{ matrix.phase }}.ps1 -Os ${{ matrix.os }}-${{ matrix.phase }}

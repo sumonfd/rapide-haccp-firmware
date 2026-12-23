@@ -1,0 +1,67 @@
+﻿RAPIDE HACCP - Imprimer les étiquettes sur l'imprimante de la caisse (version 3.7)
+==================================================================================
+
+EN BREF
+-------
+1. Imprimante à tickets allumée, avec du papier. Laissez la caisse ouverte.
+2. Double-cliquez sur RAPIDE-Imprimante.bat et répondez Oui à Windows.
+   (Avertissement de Windows, éditeur inconnu : « Exécuter », ou
+   « Informations complémentaires » puis « Exécuter quand même ».)
+3. Un ticket « TEST » ou « Passerelle OK » sort : tapez O, puis Entrée.
+   C'est fini. Vous pouvez fermer la fenêtre.
+
+Ensuite :
+  - sur ce PC : app.rapidehaccp.fr > Étiquettes > Imprimer
+    (rechargez la page si elle était déjà ouverte) ;
+  - iPhone / iPad : Réglages > Imprimante thermique >
+    « Trouver et régler automatiquement ».
+
+La passerelle tourne toute seule, sans fenêtre, et démarre avec Windows.
+
+LE LOGICIEL DE CAISSE N'EST JAMAIS MODIFIÉ
+------------------------------------------
+Il garde son réglage, son port et son tiroir-caisse. S'il garde l'imprimante
+pour lui toute la journée (port COM), le programme imprime par la connexion
+que la caisse a déjà ouverte : ni câble, ni pilote, ni réglage. L'étiquette
+attend que le ticket de caisse soit fini, et un ticket de caisse attend, au
+plus, la fin de l'étiquette en cours (quelques secondes ; une quinzaine sur un
+port COM lent : choisissez alors le format « Compacte », deux fois plus rapide).
+
+Le programme cherche tout seul, dans cet ordre : l'imprimante à tickets sur
+le réseau (prise Ethernet), un port COM libre, une imprimante Windows, une
+prise USB sans pilote, puis un port COM gardé par la caisse. Il ne choisit
+jamais l'imprimante de bureau (HP, Canon, Brother...).
+
+SI RIEN NE SORT
+---------------
+* « L'imprimante ne prend plus les données » : papier fini, capot ouvert ou
+  imprimante éteinte. Remettez-la en route, l'étiquette suivante sortira.
+* Aucun ticket de test : répondez N, le programme essaie le chemin suivant.
+  À la fin il propose d'envoyer un rapport au support : répondez O.
+* L'application web n'imprime pas : relancez RAPIDE-Imprimante.bat, puis
+  rechargez la page.
+* L'iPad ne trouve pas la passerelle : même Wi-Fi que le PC ? Autorisation de
+  Windows acceptée (pare-feu) ?
+* « Appareil USB sans pilote » : installez le pilote du fabricant (CD fourni
+  ou site : Xprinter, Munbyn, Rongta, HPRT, Epson, Star...), puis relancez.
+* Solution matérielle, si l'imprimante a une prise réseau (Ethernet) :
+  reliez-la à la box, laissez le câble de la caisse en place, et relancez.
+
+Toujours bloqué ? Double-cliquez sur Diagnostic-Imprimante.bat et répondez O :
+le support lit le rapport et vous répond. Le rapport ne contient que du
+matériel (imprimantes, ports, journal), aucune donnée client.
+
+CE QUE LE PROGRAMME AJOUTE À WINDOWS
+------------------------------------
+  - une copie de lui-même dans C:\ProgramData\RapideHACCP (modifiable par un
+    administrateur seulement) et une tâche Windows « RAPIDE HACCP - Imprimante »
+    qui le lance à l'ouverture de la session ;
+  - une règle de pare-feu : port 9100, réseau local seulement ;
+  - pour Chrome et Edge : l'autorisation « réseau local », donnée aux seuls
+    sites rapidehaccp.fr et app.rapidehaccp.fr, pour que l'application web
+    puisse parler à l'imprimante sans poser de question. Le menu du navigateur
+    peut alors afficher « Géré par votre organisation » : c'est normal.
+Desinstaller-Imprimante.bat enlève tout cela.
+
+Réglages et journal : C:\ProgramData\RapideHACCP\reglages
+(sans les droits administrateur : %APPDATA%\RapideHACCP)

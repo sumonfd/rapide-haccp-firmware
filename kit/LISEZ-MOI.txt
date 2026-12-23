@@ -1,0 +1,34 @@
+RAPIDE HACCP - PC de la caisse (Windows 10 / 11)
+================================================
+
+INSTALLER
+  1. Clic droit sur le fichier ZIP telecharge > "Extraire tout..." > Extraire.
+  2. Dans le dossier extrait, double-cliquez sur  Installer.bat
+     (si Windows affiche "Windows a protege votre ordinateur" :
+      "Informations complementaires" > "Executer quand meme").
+  3. Repondez aux questions (O = oui, Entree = oui).
+
+CE QUE CA INSTALLE (le logiciel de caisse n'est jamais modifie)
+  - L'icone "RAPIDE HACCP" sur le bureau : l'application dans sa propre fenetre.
+  - Au choix : ouverture automatique au demarrage du PC.
+  - Au choix : "Ecran mural" (temperatures en grand) sur un 2e ecran ou une TV en HDMI.
+  - Au choix : partage de l'imprimante thermique de la caisse (etiquettes DLC).
+    Un ticket de test sort : tapez O. Elle tourne ensuite toute seule, sans
+    fenetre, meme si le logiciel de caisse garde l'imprimante pour lui.
+
+POINT DE CONTROLE (toutes les 30 minutes)
+  Laissez la fenetre RAPIDE HACCP ouverte (elle peut etre reduite).
+  Page "Aujourd'hui" > "Activer les notifications" : les alertes (frigo hors
+  limites, nettoyage en retard, produit perime...) apparaissent en bas a droite
+  de l'ecran, meme par-dessus le logiciel de caisse.
+  Conseil : desactivez "Ne pas deranger" / "Assistant de concentration" de
+  Windows pendant les heures d'ouverture.
+
+DESINSTALLER
+  Double-cliquez sur  Desinstaller.bat  (dans ce dossier, ou dans
+  %LOCALAPPDATA%\RAPIDE HACCP). Vos donnees restent dans votre compte.
+
+AIDE
+  Guide : https://rapidehaccp.fr/caisse/
+  Imprimante : https://rapidehaccp.fr/imprimante/
+  E-mail : contact@rapidehaccp.fr
