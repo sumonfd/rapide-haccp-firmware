@@ -1,0 +1,68 @@
+Windows : Microsoft Windows Server 2022 Datacenter 10.0.20348   PowerShell 5.1.20348.6016   .NET 4.0.30319.42000
+Ports avant : COM2
+com0com : com0com-2.2.2.0-x64-fre-signed.zip : \com0com.cat | \com0com.inf | \com0com.sys | \ReadMe.txt | \setup.dll | \setupc.exe | \setupg.exe | \uninstall.exe | \$PLUGINSDIR\modern-wizard.bmp | \$PLUGINSDIR\nsDialogs.dll | \$PLUGINSDIR\System.dll
+  com0com.cat : Valid / CN=Steven William Hatchett, O=Steven William Hatchett, L=Middleton, S=ID, C=US / valable jusqu'au 09/23/2011 03:11:27
+  com0com.sys : NotSigned /  / valable jusqu'au 
+    setupc : code 
+           CNCA0 PortName=COM31,EmuBR=yes
+           CNCB0 PortName=COM32,EmuBR=yes
+    ComDB: COM31 - logged as "in use"
+    ComDB: COM32 - logged as "in use"
+  ports : COM2, COM32, COM31
+  OK CNCPorts com0com - serial port emulator COM0COM\PORT\CNCA0 probleme CM_PROB_NONE
+  OK CNCPorts com0com - serial port emulator COM0COM\PORT\CNCB0 probleme CM_PROB_NONE
+  OK CNCPorts com0com - bus for serial port pair emulator ROOT\CNCPORTS\0000 probleme CM_PROB_NONE
+nom Windows de COM31 : \Device\com0com10
+
+=== questions-19200
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (2552 attendu 2552) 19200 bauds 8 bits, delai 0 ms, trouve en 26 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 29165 octets, recherche 0 ms, total 16907 ms, reste a finir 0, compteur True
+  etiquette 2 : ok  | 1/1 faites, 41768 octets, recherche 0 ms, total 24696 ms, reste a finir 0, compteur True
+  etiquette 3 : ok  | 1/1 faites, 41768 octets, recherche 0 ms, total 24927 ms, reste a finir 0, compteur True
+  caisse : code de sortie 
+  caisse :  75203 questions 71, sans reponse 0, la plus longue 1829 ms
+  caisse :  75203 caisse fermee normalement apres 2 tickets, attente la plus longue 1079 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 114000 octets, etiquettes intactes 0, tickets de caisse entiers 2, debuts de ticket 2
+
+=== questions-1s
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse32 (7676 attendu 7676) 19200 bauds 8 bits, delai 0 ms, trouve en 15 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 29165 octets, recherche 0 ms, total 16768 ms, reste a finir 0, compteur True
+  etiquette 2 : ok  | 1/1 faites, 41768 octets, recherche 0 ms, total 24689 ms, reste a finir 0, compteur True
+  etiquette 3 : ok  | 1/1 faites, 41768 octets, recherche 0 ms, total 24696 ms, reste a finir 0, compteur True
+  caisse : code de sortie 
+  caisse :  75797 questions 44, sans reponse 0, la plus longue 1813 ms
+  caisse :  75797 caisse fermee normalement apres 2 tickets, attente la plus longue 391 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 113919 octets, etiquettes intactes 0, tickets de caisse entiers 2, debuts de ticket 2
+
+=== questions-9600
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (6568 attendu 6568) 9600 bauds 8 bits, delai 0 ms, trouve en 14 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 15810 octets, recherche 0 ms, total 18147 ms, reste a finir 0, compteur True
+  etiquette 2 : ok  | 1/1 faites, 25442 octets, recherche 0 ms, total 29972 ms, reste a finir 0, compteur True
+  caisse : code de sortie 
+  caisse :  75140 questions 81, sans reponse 0, la plus longue 1781 ms
+  caisse :  75140 caisse fermee normalement apres 2 tickets, attente la plus longue 2047 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 42581 octets, etiquettes intactes 0, tickets de caisse entiers 2, debuts de ticket 2
+
+=== sync-calme
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse32 (7532 attendu 7532) 19200 bauds 8 bits, delai 0 ms, trouve en 325 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 29165 octets, recherche 107 ms, total 18350 ms, reste a finir 0, compteur True
+  etiquette 2 : ok  | 1/1 faites, 29165 octets, recherche 107 ms, total 18268 ms, reste a finir 0, compteur True
+  caisse : code de sortie 
+  caisse :   7437 question bloquee 2094 ms
+  caisse :   9140 question bloquee 1703 ms
+  caisse :  11187 question bloquee 2047 ms
+  caisse :  12328 question bloquee 1141 ms
+  caisse :  14422 question bloquee 2094 ms
+  caisse :  15609 question bloquee 1187 ms
+  caisse :  60078 caisse fermee normalement apres 1 tickets, attente la plus longue 282 ms
+  caisse, lignes a regarder : 0 
+  imprimante : recu 58873 octets, etiquettes intactes 0, tickets de caisse entiers 1, debuts de ticket 1
+
+FIN phase 6
