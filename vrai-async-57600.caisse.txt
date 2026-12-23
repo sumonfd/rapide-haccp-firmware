@@ -1,0 +1,7 @@
+    62 ouvert async
+  5062 ticket 1 en 0 ms
+ 10078 ticket 2 en 0 ms
+ 15094 ticket 3 en 0 ms
+ 20109 ticket 4 en 0 ms
+ 25125 ticket 5 en 0 ms
+ 25125 caisse fermee normalement apres 5 tickets, attente la plus longue 0 ms

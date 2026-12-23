@@ -1,0 +1,85 @@
+Windows : Microsoft Windows Server 2022 Datacenter 10.0.20348   PowerShell 5.1.20348.6016   .NET 4.0.30319.42000
+Ports avant : COM2
+  port : OK Communications Port (COM2) ACPI\PNP0501\2
+nom Windows de COM2 : \Device\Serial0
+
+=== VRAI PORT COM2 caisse64 net 115200 bauds, delai 0
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (5348 attendu 5348) 115200 bauds 8 bits, delai 0 ms, trouve en 23 ms, total 26 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 1002 ms (cable a 115200 bauds : 2.1 s)
+  etiquette 2 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 953 ms (cable a 115200 bauds : 2.1 s)
+  etiquette 3 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 953 ms (cable a 115200 bauds : 2.1 s)
+  caisse : code de sortie 
+  caisse :  32141 caisse fermee normalement apres 8 tickets, attente la plus longue 0 ms
+  caisse, erreurs : 0 
+
+=== VRAI PORT COM2 caisse32 net 19200 bauds, delai 0
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse32 (2896 attendu 2896) 19200 bauds 8 bits, delai 0 ms, trouve en 14 ms, total 16 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 942 ms (cable a 19200 bauds : 12.6 s)
+  etiquette 2 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 952 ms (cable a 19200 bauds : 12.6 s)
+  caisse : code de sortie 
+  caisse :  48672 caisse fermee normalement apres 8 tickets, attente la plus longue 16 ms
+  caisse, erreurs : 0 
+
+=== VRAI PORT COM2 caisse64 sync 38400 bauds, delai 0
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (4804 attendu 4804) 38400 bauds 8 bits, delai 0 ms, trouve en 44 ms, total 373 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 24192 octets, recherche 326 ms, total 1882 ms (cable a 38400 bauds : 6.3 s)
+  etiquette 2 : ok  | 1/1 faites, 24192 octets, recherche 99 ms, total 1667 ms (cable a 38400 bauds : 6.3 s)
+  caisse : code de sortie 
+  caisse :  30297 caisse fermee normalement apres 6 tickets, attente la plus longue 0 ms
+  caisse, erreurs : 0 
+
+=== VRAI PORT COM2 caisse32 async 57600 bauds, delai 0
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse32 (8584 attendu 8584) 57600 bauds 8 bits, delai 0 ms, trouve en 15 ms, total 17 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 955 ms (cable a 57600 bauds : 4.2 s)
+  etiquette 2 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 947 ms (cable a 57600 bauds : 4.2 s)
+  caisse : code de sortie 
+  caisse :  25125 caisse fermee normalement apres 5 tickets, attente la plus longue 0 ms
+  caisse, erreurs : 0 
+
+=== VRAI PORT COM2 caisse64 net 38400 bauds, delai 1500
+  ouverture directe : garde code Windows 5
+  qui garde le port : ok  | caisse64 (5140 attendu 5140) 38400 bauds 8 bits, delai 1500 ms, trouve en 15 ms, total 17 ms, refuses : 
+  etiquette 1 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 945 ms (cable a 38400 bauds : 6.3 s)
+  etiquette 2 : ok  | 1/1 faites, 24192 octets, recherche 0 ms, total 948 ms (cable a 38400 bauds : 6.3 s)
+  caisse : code de sortie 
+  caisse :  30125 caisse fermee normalement apres 6 tickets, attente la plus longue 0 ms
+  caisse, erreurs : 0 
+
+=== VRAI PORT COM2 caisse64 bloque 115200 bauds, delai 0
+  ouverture directe : garde code Windows 5
+  qui garde le port : refuse le programme qui garde COM2 n'a pas ete trouve |  (0 attendu 7572) 0 bauds 0 bits, delai 0 ms, trouve en 219 ms, total 219 ms, refuses : DefenderAiPlatformHost, DefenderSessionHelper
+  etiquette 1 : refuse le programme qui garde COM2 n'a pas ete trouve | 0/0 faites, 0 octets, recherche 31 ms, total 32 ms (cable a 0 bauds : 0.0 s)
+  caisse : code de sortie 
+  caisse :  40078 caisse fermee normalement apres 0 tickets, attente la plus longue 0 ms
+  caisse, erreurs : 0 
+com0com : com0com-2.2.2.0-x64-fre-signed.zip : \com0com.cat | \com0com.inf | \com0com.sys | \ReadMe.txt | \setup.dll | \setupc.exe | \setupg.exe | \uninstall.exe | \$PLUGINSDIR\modern-wizard.bmp | \$PLUGINSDIR\nsDialogs.dll | \$PLUGINSDIR\System.dll
+  com0com.cat : Valid / CN=Steven William Hatchett, O=Steven William Hatchett, L=Middleton, S=ID, C=US / valable jusqu'au 09/23/2011 03:11:27
+  com0com.sys : NotSigned /  / valable jusqu'au 
+    setupc : code 
+    Invalid parameter 'RealPortName'
+           CNCA0 PortName=-
+    Invalid parameter 'RealPortName'
+           CNCB0 PortName=-
+  ports : COM2, CNCA0, CNCB0
+  OK CNCPorts com0com - serial port emulator COM0COM\PORT\CNCA0 probleme CM_PROB_NONE
+  OK CNCPorts com0com - serial port emulator COM0COM\PORT\CNCB0 probleme CM_PROB_NONE
+  OK CNCPorts com0com - bus for serial port pair emulator ROOT\CNCPORTS\0000 probleme CM_PROB_NONE
+  ouverture COM31 : Exception calling "Open" with "0" argument(s): "The port 'COM31' does not exist."
+com0com : com0com-3.0.0.0-i386-and-x64-signed.zip : \cncport.inf | \com0com.cat | \com0com.inf | \com0com.sys | \comport.inf | \ReadMe.txt | \setup.dll | \setupc.exe | \setupg.exe | \uninstall.exe.nsis | \$PLUGINSDIR\modern-wizard.bmp | \$PLUGINSDIR\nsDialogs.dll | \$PLUGINSDIR\System.dll
+  com0com.cat : Valid / CN=CyberCircuits, O=CyberCircuits, STREET=13 Sydney Street, L=Hauraki, S=Auckland, PostalCode=0622, C=NZ / valable jusqu'au 01/26/2018 23:59:59
+  com0com.sys : Valid / CN=CyberCircuits, O=CyberCircuits, STREET=13 Sydney Street, L=Hauraki, S=Auckland, PostalCode=0622, C=NZ / valable jusqu'au 01/26/2018 23:59:59
+    setupc : code 
+           CNCA1 PortName=COM#,EmuBR=yes
+           CNCB1 PortName=COM#,EmuBR=yes
+  ports : COM2, CNCA0, CNCB0
+  OK CNCPorts com0com - bus for serial port pair emulator 1 (COM# <-> COM#) ROOT\COM0COM\0000 probleme CM_PROB_NONE
+  OK CNCPorts com0com - serial port emulator COM0COM\PORT\CNCA0 probleme CM_PROB_NONE
+  OK CNCPorts com0com - serial port emulator COM0COM\PORT\CNCB0 probleme CM_PROB_NONE
+  OK CNCPorts com0com - bus for serial port pair emulator ROOT\CNCPORTS\0000 probleme CM_PROB_NONE
+  ouverture COM31 : Exception calling "Open" with "0" argument(s): "The port 'COM31' does not exist."
+com0com ne marche pas ici
+FIN phase 1

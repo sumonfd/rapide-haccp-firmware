@@ -1,0 +1,2 @@
+    15 ouvert bloque
+ 40078 caisse fermee normalement apres 0 tickets, attente la plus longue 0 ms

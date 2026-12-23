@@ -1,0 +1,2 @@
+       CNCA1 PortName=COM#,EmuBR=yes
+       CNCB1 PortName=COM#,EmuBR=yes

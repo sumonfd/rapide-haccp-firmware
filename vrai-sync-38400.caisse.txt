@@ -1,0 +1,8 @@
+     0 ouvert sync
+  5078 ticket 1 en 0 ms
+ 10141 ticket 2 en 0 ms
+ 15188 ticket 3 en 0 ms
+ 20219 ticket 4 en 0 ms
+ 25266 ticket 5 en 0 ms
+ 30297 ticket 6 en 0 ms
+ 30297 caisse fermee normalement apres 6 tickets, attente la plus longue 0 ms
